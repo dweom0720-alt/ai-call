@@ -27,13 +27,14 @@ urls=[]
 for p in range(1,21): urls.append(f"{B}&BestType=SteadySeller&CID=0&page={p}")
 for y in range(2026,1999,-1):
     for p in range(1,21): urls.append(f"{B}&BestType=YearlyBest&CID=0&Year={y}&page={p}")
-for y in range(2026,2009,-1):
-    for mo in range(1,13):
-        for p in range(1,7): urls.append(f"{B}&BestType=MonthlyBest&CID=0&Year={y}&Month={mo}&page={p}")
-for c in CATS:
-    for p in range(1,21): urls.append(f"{B}&BestType=SteadySeller&CID={c}&page={p}")
-    for y in range(2026,1999,-1):
-        for p in range(1,(21 if y>=2012 else 7)): urls.append(f"{B}&BestType=YearlyBest&CID={c}&Year={y}&page={p}")
+# 분야별 전체 목록(판매지수순)을 깊게: 베스트셀러에 오르지 않은 책까지
+BR="https://www.aladin.co.kr/shop/wbrowse.aspx?BrowseTarget=List&ViewRowsCount=50&ViewType=Detail&PublishMonth=0&SortOrder=2&Stockstatus=1&PublishDay=0"
+DEPTH={1:260,170:260,336:150,656:220,55889:150,798:220,74:150,987:110,1237:90,517:90,55890:90,1230:50,1196:40,1108:120,1137:60,2551:50,1322:40,351:60,2030:40,2105:60,13789:40}
+for c,n in DEPTH.items():
+    for p in range(1,n+1): urls.append(f"{BR}&CID={c}&page={p}")
+# 최근 출간(84일) 분야별 신간
+for c in DEPTH:
+    for p in range(1,11): urls.append(f"{BR.replace('SortOrder=2','SortOrder=6').replace('PublishDay=0','PublishDay=84')}&CID={c}&page={p}")
 if mode.startswith("probe"): urls=[urls[0],f"{B}&BestType=MonthlyBest&CID=0&Year=2025&Month=3&page=2",f"{B}&BestType=YearlyBest&CID=170&Year=2024&page=15"]
 seen=set();order=[]
 def add(items):
@@ -43,7 +44,7 @@ def add(items):
 def job(u):
     h=get(u);time.sleep(0.15);return u,parse(h)
 done=0;empty=0
-with ThreadPoolExecutor(4) as ex:
+with ThreadPoolExecutor(6) as ex:
     for u,items in ex.map(job,urls):
         done+=1
         if not items: empty+=1
@@ -53,5 +54,7 @@ with ThreadPoolExecutor(4) as ex:
             if m: print("RAW",m.group(4)[:1200])
         add(items)
         if done%200==0: print(done,len(urls),len(order),"empty",empty,flush=True)
-if not mode.startswith("probe"): json.dump(order,open("covers/catalog.json","w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
+if not mode.startswith("probe"):
+    clean2=lambda x:re.sub(r"[\t\n]"," ",x)
+    open("covers/catalog.tsv","w",encoding="utf-8").write("\n".join("\t".join(clean2(f) for f in r) for r in order))
 print("total",len(order),"requests",len(urls),"empty",empty)
