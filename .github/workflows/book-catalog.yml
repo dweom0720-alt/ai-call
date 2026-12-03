@@ -9,6 +9,7 @@ permissions:
 jobs:
   catalog:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - run: python covers/build_catalog.py "$(cat covers/catalog_req.txt)"
