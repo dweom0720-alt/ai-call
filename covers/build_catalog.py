@@ -16,7 +16,7 @@ def parse(h):
     for m in ITEM.finditer(h):
         iid,title,sub,info=m.groups()
         auth=re.findall(r'AuthorSearch=[^"]*">(.*?)</a>',info)
-        pub=re.findall(r'PublisherSearch=[^"]*">(.*?)</a>',info)
+        pub=re.findall(r'PublisherSearch=[^"]*"\s*>(.*?)</a>',info,re.I)
         y=re.search(r'(\d{4})년',info)
         out.append([clean(title),clean(auth[0]) if auth else "",y.group(1) if y else "",clean(pub[0]) if pub else ""])
     return out
