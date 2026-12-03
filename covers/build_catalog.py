@@ -34,7 +34,7 @@ for c in CATS:
     for p in range(1,21): urls.append(f"{B}&BestType=SteadySeller&CID={c}&page={p}")
     for y in range(2026,1999,-1):
         for p in range(1,(21 if y>=2012 else 7)): urls.append(f"{B}&BestType=YearlyBest&CID={c}&Year={y}&page={p}")
-if mode=="probe": urls=[urls[0],f"{B}&BestType=MonthlyBest&CID=0&Year=2025&Month=3&page=2",f"{B}&BestType=YearlyBest&CID=170&Year=2024&page=15"]
+if mode.startswith("probe"): urls=[urls[0],f"{B}&BestType=MonthlyBest&CID=0&Year=2025&Month=3&page=2",f"{B}&BestType=YearlyBest&CID=170&Year=2024&page=15"]
 seen=set();order=[]
 def add(items):
     for t,a,y,pub in items:
@@ -47,8 +47,11 @@ with ThreadPoolExecutor(4) as ex:
     for u,items in ex.map(job,urls):
         done+=1
         if not items: empty+=1
-        if mode=="probe": print(u,len(items),items[:3])
+        if mode.startswith("probe"):
+            print(u,len(items),items[:3])
+            m=ITEM.search(get(u)) 
+            if m: print("RAW",m.group(4)[:1200])
         add(items)
         if done%200==0: print(done,len(urls),len(order),"empty",empty,flush=True)
-if mode!="probe": json.dump(order,open("covers/catalog.json","w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
+if not mode.startswith("probe"): json.dump(order,open("covers/catalog.json","w",encoding="utf-8"),ensure_ascii=False,separators=(",",":"))
 print("total",len(order),"requests",len(urls),"empty",empty)
