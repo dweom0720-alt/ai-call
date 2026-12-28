@@ -4,79 +4,79 @@
 "store": "종합",
 "order": 1,
 "period": "이번 주",
-"asOf": "2026-12-21",
+"asOf": "2026-12-28",
 "source": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=0",
 "sourceName": "알라딘 주간 베스트셀러",
 "items": [
 {
 "rank": 1,
+"title": "헌터x헌터 HunterXHunter 신장판 39",
+"author": "토가시 요시히로",
+"publisher": "학산문화사(만화)",
+"note": ""
+},
+{
+"rank": 2,
 "title": "싯다르타",
 "author": "헤르만 헤세",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 58"
 },
 {
-"rank": 2,
-"title": "가호",
-"author": "무라카미 하루키",
-"publisher": "문학동네",
-"note": ""
-},
-{
 "rank": 3,
-"title": "서늘한 대화",
-"author": "정재승",
-"publisher": "어크로스",
-"note": "인공지능이 인간의 자리에 들어온 뒤, 우리에게 남겨진 질문들  Choice"
-},
-{
-"rank": 4,
-"title": "공부의 종말",
-"author": "로랑 알렉상드르",
-"publisher": "부키",
-"note": "AI와 지능 외주화 시대, 미래를 위해 어떻게 배워야 하는가  Choice"
-},
-{
-"rank": 5,
-"title": "멜로우TV 팀 나빠 추리 탐정단 2",
-"author": "멜로우TV",
-"publisher": "주니어김영사",
-"note": "ㅣ 멜로우TV 팀나빠 추리 탐정단 2"
-},
-{
-"rank": 6,
-"title": "2027 큰별쌤 최태성의 한국사능력검정시험 심화(1, 2, 3급) 개념서 (상)",
-"author": "최태성",
-"publisher": "비상교육",
-"note": "ㅣ 2027 큰별쌤 최태성 한능검"
-},
-{
-"rank": 7,
 "title": "흔한남매 24",
 "author": "흔한남매",
 "publisher": "미래엔아이세움",
 "note": "ㅣ 흔한남매"
 },
 {
+"rank": 4,
+"title": "핑거스미스 (알라딘 리커버 특별판)",
+"author": "세라 워터스",
+"publisher": "열린책들",
+"note": ""
+},
+{
+"rank": 5,
+"title": "가호",
+"author": "무라카미 하루키",
+"publisher": "문학동네",
+"note": ""
+},
+{
+"rank": 6,
+"title": "서늘한 대화",
+"author": "정재승",
+"publisher": "어크로스",
+"note": "인공지능이 인간의 자리에 들어온 뒤, 우리에게 남겨진 질문들  Choice"
+},
+{
+"rank": 7,
+"title": "공부의 종말",
+"author": "로랑 알렉상드르",
+"publisher": "부키",
+"note": "AI와 지능 외주화 시대, 미래를 위해 어떻게 배워야 하는가  Choice"
+},
+{
 "rank": 8,
-"title": "2027 큰별쌤 최태성의 한국사능력검정시험 심화(1, 2, 3급) 개념서 (하)",
+"title": "2027 큰별쌤 최태성의 한국사능력검정시험 심화(1, 2, 3급) 개념서 (상)",
 "author": "최태성",
 "publisher": "비상교육",
 "note": "ㅣ 2027 큰별쌤 최태성 한능검"
 },
 {
 "rank": 9,
-"title": "모순",
-"author": "양귀자",
-"publisher": "쓰다",
-"note": "개정판  Choice"
-},
-{
-"rank": 10,
 "title": "브람스를 좋아하세요...",
 "author": "프랑수아즈 사강",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 179"
+},
+{
+"rank": 10,
+"title": "2027 큰별쌤 최태성의 한국사능력검정시험 심화(1, 2, 3급) 개념서 (하)",
+"author": "최태성",
+"publisher": "비상교육",
+"note": "ㅣ 2027 큰별쌤 최태성 한능검"
 },
 {
 "rank": 11,
@@ -87,136 +87,136 @@
 },
 {
 "rank": 12,
-"title": "마음의 어휘력",
-"author": "조아란",
-"publisher": "페이지2(page2)",
-"note": "언어의 한계를 넘어 마음의 세계를 넓히는 일주일 단어 수업"
+"title": "모순",
+"author": "양귀자",
+"publisher": "쓰다",
+"note": "개정판  Choice"
 },
 {
 "rank": 13,
-"title": "처음 읽는 그리스 로마 신화 16",
-"author": "최설희",
-"publisher": "미래엔아이세움",
-"note": "운명을 건 전쟁 ㅣ 어린이를 위한 인문학 시리즈"
-},
-{
-"rank": 14,
 "title": "수족관",
 "author": "유래혁",
 "publisher": "포스터샵",
 "note": ""
 },
 {
-"rank": 15,
+"rank": 14,
 "title": "데미안",
 "author": "헤르만 헤세",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 44  Choice"
 },
 {
+"rank": 15,
+"title": "처음 읽는 삼국지 6",
+"author": "이문열",
+"publisher": "미래엔아이세움",
+"note": "적벽 대전 ㅣ 어린이를 위한 인문학 시리즈"
+},
+{
 "rank": 16,
-"title": "재밌다고들 하지만 나는 두 번 다시 하지 않을 일",
-"author": "데이비드 포스터 월리스",
-"publisher": "바다출판사",
-"note": ""
+"title": "마음의 어휘력",
+"author": "조아란",
+"publisher": "페이지2(page2)",
+"note": "언어의 한계를 넘어 마음의 세계를 넓히는 일주일 단어 수업"
 },
 {
 "rank": 17,
-"title": "세네카, 오늘을 빼앗기고 있는 당신에게",
-"author": "루키우스 안나이우스 세네카",
-"publisher": "논픽션",
-"note": ""
-},
-{
-"rank": 18,
 "title": "옥스브리지의 철학 수업",
 "author": "고요엘",
 "publisher": "상상스퀘어",
 "note": "정답이 없는 문제 앞에서 무너지지 않는 법"
 },
 {
+"rank": 18,
+"title": "멜로우TV 팀 나빠 추리 탐정단 2",
+"author": "멜로우TV",
+"publisher": "주니어김영사",
+"note": "ㅣ 멜로우TV 팀나빠 추리 탐정단 2"
+},
+{
 "rank": 19,
-"title": "일일 반출록",
-"author": "성해나",
-"publisher": "무제",
-"note": "ㅣ 듣는 소설 2  Choice"
+"title": "소심한 사자들에게 니체가",
+"author": "진은영",
+"publisher": "창비",
+"note": "시인 진은영의 철학 수업"
 },
 {
 "rank": 20,
-"title": "류수영의 평생 레시피 2",
-"author": "류수영",
-"publisher": "세미콜론",
-"note": "밥부터 반찬까지 매일 걱정 없는 ‘어남선생’의 쉽고 든든한 집밥 ㅣ 류수영의 평생 레시피 2"
-},
-{
-"rank": 21,
-"title": "트렌드 코리아 2027",
-"author": "김난도",
-"publisher": "미래의창",
-"note": "2027 대한민국 소비트렌드 전망  Choice"
-},
-{
-"rank": 22,
-"title": "거의 떠나온 상태에서 떠나오기",
-"author": "데이비드 포스터 월리스",
-"publisher": "바다출판사",
+"title": "세네카, 오늘을 빼앗기고 있는 당신에게",
+"author": "루키우스 안나이우스 세네카",
+"publisher": "논픽션",
 "note": ""
 },
 {
+"rank": 21,
+"title": "처음 읽는 그리스 로마 신화 16",
+"author": "최설희",
+"publisher": "미래엔아이세움",
+"note": "운명을 건 전쟁 ㅣ 어린이를 위한 인문학 시리즈"
+},
+{
+"rank": 22,
+"title": "흔한남매 과학 탐험대 19 : 미생물과 질병",
+"author": "흔한남매",
+"publisher": "주니어김영사",
+"note": "ㅣ 흔한남매 과학 탐험대 19"
+},
+{
 "rank": 23,
-"title": "카구라바치 12",
-"author": "호카조노 타케루",
-"publisher": "대원씨아이(만화)",
-"note": "선착순 더블 특전 : 양면 어나더커버 + 초회 한정 일러스트 시네마 티켓"
+"title": "고슴도치 딜레마",
+"author": "아르투어 쇼펜하우어",
+"publisher": "RISE(떠오름)",
+"note": "찔리지 않을 만큼, 얼지 않을 만큼"
 },
 {
 "rank": 24,
+"title": "헌터x헌터 HunterXHunter 신장판 38",
+"author": "토가시 요시히로",
+"publisher": "학산문화사(만화)",
+"note": ""
+},
+{
+"rank": 25,
 "title": "빵충 사육 준수 사항",
 "author": "김혜영",
 "publisher": "안전가옥",
 "note": "ㅣ 안전가옥 오리지널 48  Choice"
 },
 {
-"rank": 25,
+"rank": 26,
+"title": "에그박사 20",
+"author": "에그박사",
+"publisher": "미래엔아이세움",
+"note": "자연 생물 관찰 만화 ㅣ 에그박사 20"
+},
+{
+"rank": 27,
 "title": "동물농장",
 "author": "조지 오웰",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 5"
 },
 {
-"rank": 26,
-"title": "상실의 숲",
-"author": "샬롯 맥커너히",
-"publisher": "다산책방",
-"note": ""
-},
-{
-"rank": 27,
-"title": "[세트] 디어 제인 오스틴 에디션 2기 세트 - 전3권",
-"author": "제인 오스틴",
-"publisher": "엘리",
-"note": "ㅣ 디어 제인 오스틴 에디션"
-},
-{
 "rank": 28,
-"title": "이방인",
-"author": "알베르 카뮈",
-"publisher": "민음사",
-"note": "ㅣ 민음사 세계문학전집 266"
+"title": "트렌드 코리아 2027",
+"author": "김난도",
+"publisher": "미래의창",
+"note": "2027 대한민국 소비트렌드 전망  Choice"
 },
 {
 "rank": 29,
-"title": "매거진 조이 Vol.4 : 이런 영웅은 싫어",
-"author": "삼촌",
-"publisher": "다산코믹스",
-"note": "초판한정 특별 부록 + 히든 카드 1종 포함 ㅣ 매거진 조이 4"
-},
-{
-"rank": 30,
 "title": "쇼펜하우어 인생수업 : 한 번뿐인 삶 이렇게 살아라 (30만 부 기념 개정증보판)",
 "author": "아르투어 쇼펜하우어",
 "publisher": "하이스트",
 "note": "ㅣ 인생수업"
+},
+{
+"rank": 30,
+"title": "가르쳐줘 집사 3",
+"author": "마사키 미치",
+"publisher": "서울미디어코믹스(서울문화사)",
+"note": ""
 }
 ]
 },
@@ -225,7 +225,7 @@
 "store": "경제경영",
 "order": 2,
 "period": "이번 주",
-"asOf": "2026-12-21",
+"asOf": "2026-12-28",
 "source": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=170",
 "sourceName": "알라딘 주간 베스트셀러",
 "items": [
@@ -245,199 +245,199 @@
 },
 {
 "rank": 3,
-"title": "가짜 돈 진짜 부",
-"author": "박종훈",
-"publisher": "글로퍼스",
-"note": "화폐의 배신을 넘어 진짜 자산을 만드는 생존 전략"
-},
-{
-"rank": 4,
-"title": "AI 머니 전쟁",
-"author": "강정수",
-"publisher": "웅진지식하우스",
-"note": "AI 슈퍼사이클, 돈은 어디로 흐르는가  Choice"
-},
-{
-"rank": 5,
-"title": "최태원의 질문",
-"author": "최태원",
-"publisher": "위즈덤하우스",
-"note": "한국 경제에 던지는 35개의 진단과 제언"
-},
-{
-"rank": 6,
-"title": "이코노미스트 2027 세계대전망",
-"author": "영국 이코노미스트",
-"publisher": "한국경제신문",
-"note": ""
-},
-{
-"rank": 7,
 "title": "듀얼 브레인 2.0",
 "author": "이선 몰릭",
 "publisher": "상상스퀘어",
 "note": "AI 시대의 실용적 공존 가이드 ㅣ 듀얼 브레인"
 },
 {
-"rank": 8,
-"title": "시대예보: 수고인류의 시간",
-"author": "송길영",
-"publisher": "교보문고(단행본)",
-"note": "ㅣ 시대예보   Choice"
-},
-{
-"rank": 9,
-"title": "돈, 뜨겁게 사랑하고 차갑게 다루어라",
-"author": "앙드레 코스톨라니",
-"publisher": "미래의창",
-"note": "ㅣ 코스톨라니 투자총서 1"
-},
-{
-"rank": 10,
-"title": "돈의 심리학 (50만 부 기념 뉴 에디션)",
-"author": "모건 하우절",
-"publisher": "인플루엔셜(주)",
-"note": "당신은 왜 부자가 되지 못했는가 (보너스 스토리 수록)"
-},
-{
-"rank": 11,
-"title": "투자자 케인스",
-"author": "존 와식",
-"publisher": "에프엔미디어",
-"note": "대공황 속에서 재산을 25배 불린 경제학자의 투자법"
-},
-{
-"rank": 12,
-"title": "시장의 마법사들 더 넥스트 제너레이션",
-"author": "잭 슈웨거",
+"rank": 4,
+"title": "최태원의 질문",
+"author": "최태원",
 "publisher": "위즈덤하우스",
-"note": "시장을 이긴 세계 최고 차세대 트레이더들의 압도적 투자 원칙과 전략"
+"note": "한국 경제에 던지는 35개의 진단과 제언"
 },
 {
-"rank": 13,
-"title": "나의 첫 번째 부동산 교과서 (10만 부 기념 스페셜 에디션)",
-"author": "송희구",
-"publisher": "서삼독",
-"note": "Choice"
+"rank": 5,
+"title": "케이스택",
+"author": "권도혁",
+"publisher": "파이퍼프레스",
+"note": "세상을 매혹한 한국 취향 산업의 설계도"
 },
 {
-"rank": 14,
-"title": "돈의 속성 (400쇄 리커버 에디션)",
-"author": "김승호",
-"publisher": "스노우폭스북스",
+"rank": 6,
+"title": "금융 워크북",
+"author": "카카오페이",
+"publisher": "에피케",
+"note": "모두를 위한 금융 해결책"
+},
+{
+"rank": 7,
+"title": "AI 머니 전쟁",
+"author": "강정수",
+"publisher": "웅진지식하우스",
+"note": "AI 슈퍼사이클, 돈은 어디로 흐르는가  Choice"
+},
+{
+"rank": 8,
+"title": "이코노미스트 2027 세계대전망",
+"author": "영국 이코노미스트",
+"publisher": "한국경제신문",
 "note": ""
 },
 {
-"rank": 15,
-"title": "클로드 코드 제대로 시작하기",
-"author": "주홍철",
-"publisher": "길벗",
-"note": "최신 클로드 코드 완벽 반영! 바이브 코딩부터 숏폼 자동화, AI 비서, SDD, 하네스 엔지니어링까지, 에이전틱 코딩, AI 에이전트, MCP"
+"rank": 9,
+"title": "가짜 돈 진짜 부",
+"author": "박종훈",
+"publisher": "글로퍼스",
+"note": "화폐의 배신을 넘어 진짜 자산을 만드는 생존 전략"
 },
 {
-"rank": 16,
-"title": "AI 2027",
-"author": "김덕진",
-"publisher": "스마트북스",
-"note": "트렌드 & 활용백과  Choice"
-},
-{
-"rank": 17,
-"title": "예측 수단, 새로운 권력의 탄생",
-"author": "맥시밀리안 카시",
-"publisher": "알레",
-"note": "인공지능의 목표를 독점하고 우리의 미래를 통제하는 소수는 누구인가"
-},
-{
-"rank": 18,
-"title": "생각에 관한 생각",
-"author": "대니얼 카너먼",
-"publisher": "김영사",
-"note": "우리의 행동을 지배하는 생각의 반란!  Choice"
-},
-{
-"rank": 19,
-"title": "독하게 돈 공부",
-"author": "박소연",
-"publisher": "메이븐",
-"note": "10년 뒤 미래를 바꾸는 유일한 방법"
-},
-{
-"rank": 20,
+"rank": 10,
 "title": "이상한 AI, 속이는 AI, 위험한 AI",
 "author": "한상기",
 "publisher": "책만",
 "note": "안전한 AGI를 위해 알아야 할 AI의 10가지 그림자"
 },
 {
-"rank": 21,
-"title": "찰리 멍거 바이블 완결판",
-"author": "김재현",
-"publisher": "에프엔미디어",
-"note": "대가들의 스승, 멍거가 남긴 투자와 삶의 지혜"
+"rank": 11,
+"title": "돈의 심리학 (50만 부 기념 뉴 에디션)",
+"author": "모건 하우절",
+"publisher": "인플루엔셜(주)",
+"note": "당신은 왜 부자가 되지 못했는가 (보너스 스토리 수록)"
 },
 {
-"rank": 22,
-"title": "머니 트렌드 2027",
-"author": "정태익",
-"publisher": "북모먼트",
-"note": "격변의 위기를 기회로 바꾸는 55가지 돈의 흐름"
+"rank": 12,
+"title": "AI 2027",
+"author": "김덕진",
+"publisher": "스마트북스",
+"note": "트렌드 & 활용백과  Choice"
 },
 {
-"rank": 23,
-"title": "슬픈한국",
-"author": "박홍기",
-"publisher": "바른북스",
-"note": ""
+"rank": 13,
+"title": "시대예보: 수고인류의 시간",
+"author": "송길영",
+"publisher": "교보문고(단행본)",
+"note": "ㅣ 시대예보   Choice"
 },
 {
-"rank": 24,
-"title": "나는 코드를 모르는 AI 팀장입니다",
-"author": "정수진",
-"publisher": "웅진지식하우스",
-"note": "세상에서 가장 똑똑한 기계를 만드는 곳에서 찾은 인간의 미래 가치"
-},
-{
-"rank": 25,
-"title": "부의 곡선",
-"author": "안유화",
-"publisher": "경이로움",
-"note": "인생의 손익분기점을 넘어야 돈이 나를 위해 일한다  Choice"
-},
-{
-"rank": 26,
-"title": "EBS 다큐프라임 자본주의",
-"author": "EBS 자본주의 제작팀",
-"publisher": "가나출판사",
+"rank": 14,
+"title": "나의 첫 번째 부동산 교과서 (10만 부 기념 스페셜 에디션)",
+"author": "송희구",
+"publisher": "서삼독",
 "note": "Choice"
 },
 {
-"rank": 27,
-"title": "투자에 대한 생각",
-"author": "하워드 막스",
-"publisher": "비즈니스맵",
-"note": "월스트리트가 가장 신뢰한 하워드 막스의 20가지 투자 철학"
-},
-{
-"rank": 28,
-"title": "일본 광고 카피 도감 (윈터 에디션)",
-"author": "오하림",
-"publisher": "서교책방",
-"note": ""
-},
-{
-"rank": 29,
+"rank": 15,
 "title": "팔란티어의 제왕",
 "author": "맥스 채프킨",
 "publisher": "윌북",
 "note": "창조적 파괴자 피터 틸의 거의 모든 역사"
 },
 {
+"rank": 16,
+"title": "AI, 신의 탄생 인간의 종말",
+"author": "엘리에저 유드코스키",
+"publisher": "상상스퀘어",
+"note": "초지능의 탄생, 그 이후 벌어질 일들"
+},
+{
+"rank": 17,
+"title": "부의 곡선",
+"author": "안유화",
+"publisher": "경이로움",
+"note": "인생의 손익분기점을 넘어야 돈이 나를 위해 일한다  Choice"
+},
+{
+"rank": 18,
+"title": "독하게 돈 공부",
+"author": "박소연",
+"publisher": "메이븐",
+"note": "10년 뒤 미래를 바꾸는 유일한 방법"
+},
+{
+"rank": 19,
+"title": "일본 광고 카피 도감 (윈터 에디션)",
+"author": "오하림",
+"publisher": "서교책방",
+"note": ""
+},
+{
+"rank": 20,
+"title": "트레이더 마인드셋",
+"author": "이종호(전황)",
+"publisher": "비소울",
+"note": "200억 트레이더 전황의 주식 습관"
+},
+{
+"rank": 21,
+"title": "한국은 어떻게 제조 강국이 되었나",
+"author": "권순우",
+"publisher": "메디치미디어",
+"note": "반도체에서 조선, 방산, K-뷰티까지, 한국 제조업의 경쟁력과 미래"
+},
+{
+"rank": 22,
+"title": "클로드 코드 제대로 시작하기",
+"author": "주홍철",
+"publisher": "길벗",
+"note": "최신 클로드 코드 완벽 반영! 바이브 코딩부터 숏폼 자동화, AI 비서, SDD, 하네스 엔지니어링까지, 에이전틱 코딩, AI 에이전트, MCP"
+},
+{
+"rank": 23,
+"title": "생각에 관한 생각",
+"author": "대니얼 카너먼",
+"publisher": "김영사",
+"note": "우리의 행동을 지배하는 생각의 반란!  Choice"
+},
+{
+"rank": 24,
+"title": "부의 대격변",
+"author": "손진석",
+"publisher": "쌤앤파커스",
+"note": "소득의 시대에서 자산의 시대로"
+},
+{
+"rank": 25,
+"title": "돈의 속성 (400쇄 리커버 에디션)",
+"author": "김승호",
+"publisher": "스노우폭스북스",
+"note": ""
+},
+{
+"rank": 26,
+"title": "시장의 마법사들 더 넥스트 제너레이션",
+"author": "잭 슈웨거",
+"publisher": "위즈덤하우스",
+"note": "시장을 이긴 세계 최고 차세대 트레이더들의 압도적 투자 원칙과 전략"
+},
+{
+"rank": 27,
+"title": "세상이 무너질 때를 위한 자본주의 공부",
+"author": "김정인",
+"publisher": "초목서가",
+"note": ""
+},
+{
+"rank": 28,
+"title": "나는 코드를 모르는 AI 팀장입니다",
+"author": "정수진",
+"publisher": "웅진지식하우스",
+"note": "세상에서 가장 똑똑한 기계를 만드는 곳에서 찾은 인간의 미래 가치"
+},
+{
+"rank": 29,
+"title": "돈, 뜨겁게 사랑하고 차갑게 다루어라",
+"author": "앙드레 코스톨라니",
+"publisher": "미래의창",
+"note": "ㅣ 코스톨라니 투자총서 1"
+},
+{
 "rank": 30,
-"title": "박태웅의 AI 사회",
-"author": "박태웅",
-"publisher": "한빛비즈",
-"note": "전기국가의 거대한 전환점, 다시 쓰는 일과 조직과 국가의 미래  Choice"
+"title": "투자에 대한 생각",
+"author": "하워드 막스",
+"publisher": "비즈니스맵",
+"note": "월스트리트가 가장 신뢰한 하워드 막스의 20가지 투자 철학"
 }
 ]
 },
@@ -446,7 +446,7 @@
 "store": "인문",
 "order": 3,
 "period": "이번 주",
-"asOf": "2026-12-21",
+"asOf": "2026-12-28",
 "source": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=656",
 "sourceName": "알라딘 주간 베스트셀러",
 "items": [
@@ -466,24 +466,24 @@
 },
 {
 "rank": 3,
-"title": "세네카, 오늘을 빼앗기고 있는 당신에게",
-"author": "루키우스 안나이우스 세네카",
-"publisher": "논픽션",
-"note": ""
-},
-{
-"rank": 4,
 "title": "옥스브리지의 철학 수업",
 "author": "고요엘",
 "publisher": "상상스퀘어",
 "note": "정답이 없는 문제 앞에서 무너지지 않는 법"
 },
 {
+"rank": 4,
+"title": "소심한 사자들에게 니체가",
+"author": "진은영",
+"publisher": "창비",
+"note": "시인 진은영의 철학 수업"
+},
+{
 "rank": 5,
-"title": "쇼펜하우어 인생수업 : 한 번뿐인 삶 이렇게 살아라 (30만 부 기념 개정증보판)",
-"author": "아르투어 쇼펜하우어",
-"publisher": "하이스트",
-"note": "ㅣ 인생수업"
+"title": "세네카, 오늘을 빼앗기고 있는 당신에게",
+"author": "루키우스 안나이우스 세네카",
+"publisher": "논픽션",
+"note": ""
 },
 {
 "rank": 6,
@@ -494,10 +494,10 @@
 },
 {
 "rank": 7,
-"title": "인생을 위한 최소한의 생각",
-"author": "신영준",
-"publisher": "상상스퀘어",
-"note": ""
+"title": "쇼펜하우어 인생수업 : 한 번뿐인 삶 이렇게 살아라 (30만 부 기념 개정증보판)",
+"author": "아르투어 쇼펜하우어",
+"publisher": "하이스트",
+"note": "ㅣ 인생수업"
 },
 {
 "rank": 8,
@@ -508,17 +508,17 @@
 },
 {
 "rank": 9,
-"title": "니체의 초월자",
-"author": "프리드리히 니체",
-"publisher": "히읏",
+"title": "인생을 위한 최소한의 생각",
+"author": "신영준",
+"publisher": "상상스퀘어",
 "note": ""
 },
 {
 "rank": 10,
-"title": "막막한 밤에는 철학을 읽어야 한다",
-"author": "박찬국",
-"publisher": "터칭",
-"note": "인생의 모든 선택 앞에서 나를 지켜줄 철학의 지혜"
+"title": "니체의 초월자",
+"author": "프리드리히 니체",
+"publisher": "히읏",
+"note": ""
 },
 {
 "rank": 11,
@@ -529,136 +529,136 @@
 },
 {
 "rank": 12,
-"title": "문해내공",
-"author": "신종호",
-"publisher": "상상스퀘어",
-"note": "AI 시대, 생존을 넘어 품격을 만드는 국어력의 힘"
-},
-{
-"rank": 13,
-"title": "박완서의 낱말들",
-"author": "박완서",
-"publisher": "웅진지식하우스",
-"note": "아름다운 낱말 하나를 얻는 순간 세계는 곱절로 선명해진다"
-},
-{
-"rank": 14,
-"title": "소심한 사자들에게 니체가",
-"author": "진은영",
-"publisher": "창비",
-"note": "시인 진은영의 철학 수업"
-},
-{
-"rank": 15,
 "title": "차라투스트라는 이렇게 말했다",
 "author": "프리드리히 니체",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 94"
 },
 {
-"rank": 16,
-"title": "다시 연필을 들어야 할 때",
-"author": "재러드 쿠니 호바스",
-"publisher": "바다출판사",
-"note": "Choice"
+"rank": 13,
+"title": "막막한 밤에는 철학을 읽어야 한다",
+"author": "박찬국",
+"publisher": "터칭",
+"note": "인생의 모든 선택 앞에서 나를 지켜줄 철학의 지혜"
 },
 {
-"rank": 17,
-"title": "위버멘쉬",
-"author": "프리드리히 니체",
-"publisher": "RISE(떠오름)",
-"note": "누구의 시선도 아닌, 내 의지대로 살겠다는 선언"
-},
-{
-"rank": 18,
+"rank": 14,
 "title": "총 균 쇠",
 "author": "재레드 다이아몬드",
 "publisher": "김영사",
 "note": "인간 사회의 운명을 바꾼 힘"
 },
 {
+"rank": 15,
+"title": "어두울 때에야 보이는 것들이 있습니다",
+"author": "슈테판 츠바이크",
+"publisher": "다산초당",
+"note": "슈테판 츠바이크의 마지막 수업  Choice"
+},
+{
+"rank": 16,
+"title": "문해내공",
+"author": "신종호",
+"publisher": "상상스퀘어",
+"note": "AI 시대, 생존을 넘어 품격을 만드는 국어력의 힘"
+},
+{
+"rank": 17,
+"title": "독자를 끝까지 붙잡는 이야기 구조 짜는 법",
+"author": "K.M. 웨일랜드",
+"publisher": "아날로그(글담)",
+"note": "핵심 10단계로 이야기를 탄탄하게 구성하는 작법술 ㅣ 예비 작가를 전업 작가로 만드는 작법서 시리즈 4"
+},
+{
+"rank": 18,
+"title": "박완서의 낱말들",
+"author": "박완서",
+"publisher": "웅진지식하우스",
+"note": "아름다운 낱말 하나를 얻는 순간 세계는 곱절로 선명해진다"
+},
+{
 "rank": 19,
-"title": "지능의 기원",
-"author": "맥스 베넷",
-"publisher": "더퀘스트",
-"note": "우리의 뇌 그리고 AI를 만든 다섯 번의 혁신"
-},
-{
-"rank": 20,
-"title": "명상록 (그리스어 원전 완역본)",
-"author": "마르쿠스 아우렐리우스",
-"publisher": "현대지성",
-"note": "철학자 황제가 전쟁터에서 자신에게 쓴 일기 ㅣ 현대지성 클래식 18"
-},
-{
-"rank": 21,
-"title": "빅터 프랭클의 죽음의 수용소에서",
-"author": "빅터 프랭클",
-"publisher": "청아출판사",
-"note": "한국어판 발매 20주년 기념판"
-},
-{
-"rank": 22,
-"title": "옥희와 상열",
-"author": "임옥희",
-"publisher": "어웨이크(AWAKE)",
-"note": "늙음과 공존에 관하여 ㅣ 아지트 1  Choice"
-},
-{
-"rank": 23,
-"title": "사랑의 기술",
-"author": "에리히 프롬",
-"publisher": "문예출판사",
-"note": ""
-},
-{
-"rank": 24,
-"title": "미셸 푸코 입문",
-"author": "배세진",
-"publisher": "생각의힘",
-"note": "권력과 주체, 저항을 가로지르는 위대한 사유의 여정"
-},
-{
-"rank": 25,
-"title": "세네카 인생수업 : 죽음을 두려워하기 전에 제대로 살지 못한 삶을 두려워하라",
-"author": "세네카",
-"publisher": "하이스트",
-"note": "ㅣ 인생수업"
-},
-{
-"rank": 26,
-"title": "독서의 기술",
-"author": "고명환",
-"publisher": "라곰",
-"note": "책은 어떻게 삶의 무기가 되는가, 서점인이 뽑은 올해의 책  Choice"
-},
-{
-"rank": 27,
-"title": "책 공포증",
-"author": "세라 치하야",
-"publisher": "미간",
-"note": "어느 독서광의 고백  Choice"
-},
-{
-"rank": 28,
-"title": "새로운 세계 만들기 : 커먼즈의 코스모폴리틱스를 향하여",
-"author": "크리스티앙 라발",
-"publisher": "원더박스",
-"note": "다른 세상을 향한 실천의 역사, 그리고 우리가 만들어갈 세계(들)"
-},
-{
-"rank": 29,
 "title": "아멘 이펙트",
 "author": "섀런 브라우스",
 "publisher": "상상스퀘어",
 "note": ""
 },
 {
-"rank": 30,
+"rank": 20,
+"title": "위버멘쉬",
+"author": "프리드리히 니체",
+"publisher": "RISE(떠오름)",
+"note": "누구의 시선도 아닌, 내 의지대로 살겠다는 선언"
+},
+{
+"rank": 21,
+"title": "지능의 기원",
+"author": "맥스 베넷",
+"publisher": "더퀘스트",
+"note": "우리의 뇌 그리고 AI를 만든 다섯 번의 혁신"
+},
+{
+"rank": 22,
+"title": "미셸 푸코 입문",
+"author": "배세진",
+"publisher": "생각의힘",
+"note": "권력과 주체, 저항을 가로지르는 위대한 사유의 여정"
+},
+{
+"rank": 23,
+"title": "읽는 인간",
+"author": "오에 겐자부로",
+"publisher": "상상스퀘어",
+"note": "노벨문학상 수상 작가 오에 겐자부로의 마지막 독서 강의"
+},
+{
+"rank": 24,
+"title": "철새와의 일 년",
+"author": "정세랑",
+"publisher": "슬로비",
+"note": "철새에 머문 마음, 열두 통의 편지"
+},
+{
+"rank": 25,
+"title": "빅터 프랭클의 죽음의 수용소에서",
+"author": "빅터 프랭클",
+"publisher": "청아출판사",
+"note": "한국어판 발매 20주년 기념판"
+},
+{
+"rank": 26,
 "title": "두려움 없는 삶에 대하여 (국내 최초 단권 완역본)",
 "author": "에픽테토스",
 "publisher": "현대지성",
 "note": "에픽테토스 스토아 철학 전집 ㅣ 현대지성 클래식 80"
+},
+{
+"rank": 27,
+"title": "명상록 (그리스어 원전 완역본)",
+"author": "마르쿠스 아우렐리우스",
+"publisher": "현대지성",
+"note": "철학자 황제가 전쟁터에서 자신에게 쓴 일기 ㅣ 현대지성 클래식 18"
+},
+{
+"rank": 28,
+"title": "패배를 껴안고",
+"author": "존 다우어",
+"publisher": "민음사",
+"note": "제2차 세계대전 후의 일본과 일본인, 개정판"
+},
+{
+"rank": 29,
+"title": "다시 연필을 들어야 할 때",
+"author": "재러드 쿠니 호바스",
+"publisher": "바다출판사",
+"note": "Choice"
+},
+{
+"rank": 30,
+"title": "인생에 한 번은 동양철학",
+"author": "오사지마 마사오",
+"publisher": "딥앤와이드(Deep&WIde)",
+"note": ""
 }
 ]
 },
@@ -667,7 +667,7 @@
 "store": "자기계발",
 "order": 4,
 "period": "이번 주",
-"asOf": "2026-12-21",
+"asOf": "2026-12-28",
 "source": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=336",
 "sourceName": "알라딘 주간 베스트셀러",
 "items": [
@@ -680,45 +680,45 @@
 },
 {
 "rank": 2,
-"title": "아주 작은 습관의 힘 (50만 부 기념 스페셜 에디션)",
-"author": "제임스 클리어",
-"publisher": "비즈니스북스",
-"note": "최고의 변화는 어떻게 만들어지는가"
-},
-{
-"rank": 3,
 "title": "듀얼 브레인 2.0",
 "author": "이선 몰릭",
 "publisher": "상상스퀘어",
 "note": "AI 시대의 실용적 공존 가이드 ㅣ 듀얼 브레인"
 },
 {
+"rank": 3,
+"title": "아주 작은 습관의 힘 (50만 부 기념 스페셜 에디션)",
+"author": "제임스 클리어",
+"publisher": "비즈니스북스",
+"note": "최고의 변화는 어떻게 만들어지는가"
+},
+{
 "rank": 4,
-"title": "내면 근력",
-"author": "짐 머피",
-"publisher": "윌북",
-"note": ""
+"title": "지적인 어른을 위한 인풋×습관 도감",
+"author": "가바사와 시온",
+"publisher": "현대지성",
+"note": "보고 듣고 읽는 족족 내 것이 되는 뇌과학 기반 80가지 작은 기술"
 },
 {
 "rank": 5,
+"title": "어른이 되기 위한 감정 수업",
+"author": "황시투안",
+"publisher": "이든서재",
+"note": "나를 이해하는 순간, 비로소 어른이 되었다"
+},
+{
+"rank": 6,
 "title": "감정을 다스리면 인생이 달라진다",
 "author": "데이비드 J. 리버만",
 "publisher": "북파머스",
 "note": "어떤 순간에도 흔들리지 않는 평정의 기술"
 },
 {
-"rank": 6,
-"title": "시추에이티드",
-"author": "앤절라 더크워스",
-"publisher": "비즈니스북스",
-"note": "의지, 노력, 끈기를 성공으로 연결하는 사람과 장소의 힘  Choice"
-},
-{
 "rank": 7,
-"title": "독서의 기술",
-"author": "고명환",
-"publisher": "라곰",
-"note": "책은 어떻게 삶의 무기가 되는가, 서점인이 뽑은 올해의 책  Choice"
+"title": "양처럼 살 것인가 늑대처럼 살 것인가",
+"author": "kabbu",
+"publisher": "북파이브",
+"note": "온순한 나와 결별하라"
 },
 {
 "rank": 8,
@@ -729,142 +729,142 @@
 },
 {
 "rank": 9,
+"title": "플루언트 포에버",
+"author": "게이브리얼 와이너",
+"publisher": "페이지2(page2)",
+"note": "어떤 언어든 빠르게 배우고 절대로 까먹지 않는 법"
+},
+{
+"rank": 10,
+"title": "내면 근력",
+"author": "짐 머피",
+"publisher": "윌북",
+"note": ""
+},
+{
+"rank": 11,
 "title": "아주 작은 습관의 힘 평생 일력",
 "author": "제임스 클리어",
 "publisher": "오팬하우스",
 "note": "당신의 인생을 바꿀 365가지 문장들"
 },
 {
-"rank": 10,
-"title": "투자자 케인스",
-"author": "존 와식",
-"publisher": "에프엔미디어",
-"note": "대공황 속에서 재산을 25배 불린 경제학자의 투자법"
-},
-{
-"rank": 11,
+"rank": 12,
 "title": "운이 좋아지는 도감",
 "author": "구와나 마사노리",
 "publisher": "서교책방",
 "note": "일상에서 바로 써먹는 럭키 포인트"
 },
 {
-"rank": 12,
-"title": "지적인 대화력",
-"author": "희렌최",
-"publisher": "북로망스",
-"note": "어디서나 통하는 다섯 가지 말의 법칙"
-},
-{
 "rank": 13,
-"title": "세상은 당신을 위해 돌아가지 않는다",
-"author": "닐스 오버가드",
-"publisher": "서교책방",
-"note": "자기 소모에서 나를 지키는 철학 안내서"
+"title": "독서의 기술",
+"author": "고명환",
+"publisher": "라곰",
+"note": "책은 어떻게 삶의 무기가 되는가, 서점인이 뽑은 올해의 책  Choice"
 },
 {
 "rank": 14,
+"title": "팔란티어의 제왕",
+"author": "맥스 채프킨",
+"publisher": "윌북",
+"note": "창조적 파괴자 피터 틸의 거의 모든 역사"
+},
+{
+"rank": 15,
+"title": "로이스의 시크릿 영어 노트",
+"author": "정김경숙(로이스 김)",
+"publisher": "부키",
+"note": "40세에 시작한 영어로 50세에 비원어민 최초 구글 본사 커뮤니케이션 디렉터가 된"
+},
+{
+"rank": 16,
 "title": "데일 카네기 인간관계론 (50만부 돌파 초판 무삭제 완역본)",
 "author": "데일 카네기",
 "publisher": "현대지성",
 "note": "ㅣ 데일 카네기 원전 완역본 시리즈"
 },
 {
-"rank": 15,
-"title": "일 잘하는 사람은 AI를 이렇게 쓴다",
-"author": "정보근",
-"publisher": "지니의서재",
-"note": "1,000회 AI 교육 현장에서 검증한 업무 효율화 공식과 실전 워크북"
-},
-{
-"rank": 16,
-"title": "양처럼 살 것인가 늑대처럼 살 것인가",
-"author": "kabbu",
-"publisher": "북파이브",
-"note": "온순한 나와 결별하라"
-},
-{
 "rank": 17,
+"title": "삶을 가볍게 만드는 버림의 기술",
+"author": "마스노 슌묘",
+"publisher": "알토북스",
+"note": "소중한 것을 놓치지 않도록 불필요한 것들과 헤어지는 법"
+},
+{
+"rank": 18,
 "title": "부처님 말씀대로 살아보니",
 "author": "토니 페르난도",
 "publisher": "윌마",
 "note": "인생이 가벼워지는 15가지 불교 수업"
 },
 {
-"rank": 18,
-"title": "방을 치웠을 뿐인데 운이 트이기 시작했다",
-"author": "마스다 미츠히로",
-"publisher": "서스테인",
-"note": "400만 명의 인생을 바꾼 기적의 청소력"
-},
-{
 "rank": 19,
-"title": "내 인생이 왜 당신 마음에 들어야 합니까",
-"author": "김경일",
-"publisher": "퍼스트펭귄",
-"note": "남들 마음속에 살다 내 인생을 놓친 사람들에게"
-},
-{
-"rank": 20,
-"title": "신경 끄기의 기술 (한교동 에디션, 미니북 한정판)",
-"author": "마크 맨슨",
-"publisher": "갤리온",
-"note": "인생에서 가장 중요한 것만 남기는 힘"
-},
-{
-"rank": 21,
-"title": "창조적 행위 : 존재의 방식",
-"author": "릭 루빈",
-"publisher": "코쿤북스",
+"title": "주의를 기울이는 법",
+"author": "롭 워커",
+"publisher": "마주",
 "note": "Choice"
 },
 {
-"rank": 22,
+"rank": 20,
 "title": "굿 바이브",
 "author": "이하영",
 "publisher": "미다스북스",
 "note": "상상을 현실로 바꾸는 기적의 힘"
 },
 {
+"rank": 21,
+"title": "시추에이티드",
+"author": "앤절라 더크워스",
+"publisher": "비즈니스북스",
+"note": "의지, 노력, 끈기를 성공으로 연결하는 사람과 장소의 힘  Choice"
+},
+{
+"rank": 22,
+"title": "세상은 당신을 위해 돌아가지 않는다",
+"author": "닐스 오버가드",
+"publisher": "서교책방",
+"note": "자기 소모에서 나를 지키는 철학 안내서"
+},
+{
 "rank": 23,
-"title": "말투만 바꿨을 뿐인데 (10만 부 기념 개정판)",
-"author": "김민성",
-"publisher": "모티브",
-"note": ""
+"title": "나는 왜 네 말이 힘들까",
+"author": "박재연",
+"publisher": "한빛라이프",
+"note": "꼬인 관계를 풀어주는 연결의 대화 수업, 개정증보판"
 },
 {
 "rank": 24,
-"title": "손자병법",
-"author": "손무",
-"publisher": "현대지성",
-"note": "이겨놓고 싸우는 인생의 지혜 ㅣ 현대지성 클래식 69"
+"title": "지적인 대화력",
+"author": "희렌최",
+"publisher": "북로망스",
+"note": "어디서나 통하는 다섯 가지 말의 법칙"
 },
 {
 "rank": 25,
-"title": "기억 잘하는 뇌",
-"author": "앤드류 버드슨",
-"publisher": "상상스퀘어",
-"note": "뇌과학이 밝힌 기억의 모든 것"
-},
-{
-"rank": 26,
 "title": "사고외주",
 "author": "홍진기",
 "publisher": "어크로스",
 "note": "생각하지 않는 인간의 출현  Choice"
 },
 {
+"rank": 26,
+"title": "손자병법",
+"author": "손무",
+"publisher": "현대지성",
+"note": "이겨놓고 싸우는 인생의 지혜 ㅣ 현대지성 클래식 69"
+},
+{
 "rank": 27,
-"title": "쓸 만한 어른",
-"author": "이호선",
-"publisher": "오아시스",
-"note": "완벽한 어른 말고, 제 몫을 하는 어른으로 사는 법"
+"title": "퍼플필",
+"author": "진쏠미",
+"publisher": "클랩북스",
+"note": "깨어나, 원하는 삶을 창조하라"
 },
 {
 "rank": 28,
-"title": "주의를 기울이는 법",
-"author": "롭 워커",
-"publisher": "마주",
+"title": "창조적 행위 : 존재의 방식",
+"author": "릭 루빈",
+"publisher": "코쿤북스",
 "note": "Choice"
 },
 {
@@ -876,10 +876,10 @@
 },
 {
 "rank": 30,
-"title": "운해력",
-"author": "신기율",
-"publisher": "노티스",
-"note": ""
+"title": "더 시스템",
+"author": "스콧 애덤스",
+"publisher": "베리북",
+"note": "거의 모든 일에 실패하던 자가 결국 큰 성공을 이루어낸 방법, 개정판"
 }
 ]
 },
@@ -888,7 +888,7 @@
 "store": "에세이",
 "order": 5,
 "period": "이번 주",
-"asOf": "2026-12-21",
+"asOf": "2026-12-28",
 "source": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=55889",
 "sourceName": "알라딘 주간 베스트셀러",
 "items": [
@@ -901,45 +901,45 @@
 },
 {
 "rank": 2,
-"title": "재밌다고들 하지만 나는 두 번 다시 하지 않을 일",
-"author": "데이비드 포스터 월리스",
-"publisher": "바다출판사",
+"title": "자연의 것들은 그저 자란다",
+"author": "이윤 리",
+"publisher": "다산책방",
 "note": ""
 },
 {
 "rank": 3,
-"title": "거의 떠나온 상태에서 떠나오기",
-"author": "데이비드 포스터 월리스",
-"publisher": "바다출판사",
-"note": ""
-},
-{
-"rank": 4,
-"title": "[세트] 디어 제인 오스틴 에디션 2기 세트 - 전3권",
-"author": "제인 오스틴",
-"publisher": "엘리",
-"note": "ㅣ 디어 제인 오스틴 에디션"
-},
-{
-"rank": 5,
-"title": "고르고르 기분 가게",
-"author": "슬로보트",
-"publisher": "어떤우주",
-"note": "ㅣ 고르고르   Choice"
-},
-{
-"rank": 6,
 "title": "그랬다고 적었다",
 "author": "김애란",
 "publisher": "문학동네",
 "note": ""
 },
 {
-"rank": 7,
-"title": "자연의 것들은 그저 자란다",
-"author": "이윤 리",
-"publisher": "다산책방",
+"rank": 4,
+"title": "산타 일기",
+"author": "이지혜",
+"publisher": "세종마루",
 "note": ""
+},
+{
+"rank": 5,
+"title": "나는 당신이 빈틈없이 행복했으면 좋겠습니다",
+"author": "이혁",
+"publisher": "새벽녘",
+"note": ""
+},
+{
+"rank": 6,
+"title": "악수도 없이 헤어졌다",
+"author": "피천득",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 469"
+},
+{
+"rank": 7,
+"title": "박완서의 낱말들",
+"author": "박완서",
+"publisher": "웅진지식하우스",
+"note": "아름다운 낱말 하나를 얻는 순간 세계는 곱절로 선명해진다"
 },
 {
 "rank": 8,
@@ -950,38 +950,38 @@
 },
 {
 "rank": 9,
-"title": "나는 당신이 빈틈없이 행복했으면 좋겠습니다",
-"author": "이혁",
-"publisher": "새벽녘",
-"note": ""
+"title": "질투 수련",
+"author": "이예지",
+"publisher": "세미콜론",
+"note": "내게 없는 것으로 삶과 맞서는 법"
 },
 {
 "rank": 10,
-"title": "악수도 없이 헤어졌다",
-"author": "피천득",
-"publisher": "민음사",
-"note": "ㅣ 민음사 세계문학전집 469"
+"title": "경주멍",
+"author": "국립경주박물관 문화유산 큐레이션 서비스 「똑똑, 신라 산책」 참여자",
+"publisher": "세종(세종서적)",
+"note": "천 년을 거슬러 만난 반가운 것들"
 },
 {
 "rank": 11,
-"title": "곽튜브 인생 표류기",
-"author": "곽준빈",
-"publisher": "아라크네",
-"note": "히키코모리의 유쾌한 반란"
+"title": "철새와의 일 년",
+"author": "정세랑",
+"publisher": "슬로비",
+"note": "철새에 머문 마음, 열두 통의 편지"
 },
 {
 "rank": 12,
-"title": "박완서의 낱말들",
-"author": "박완서",
-"publisher": "웅진지식하우스",
-"note": "아름다운 낱말 하나를 얻는 순간 세계는 곱절로 선명해진다"
+"title": "시지프 신화",
+"author": "알베르 카뮈",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 343"
 },
 {
 "rank": 13,
-"title": "나는 왜 오늘도 피아노 앞에 앉을까",
-"author": "안종도",
-"publisher": "어크로스",
-"note": "피아니스트 안종도 에세이"
+"title": "재밌다고들 하지만 나는 두 번 다시 하지 않을 일",
+"author": "데이비드 포스터 월리스",
+"publisher": "바다출판사",
+"note": ""
 },
 {
 "rank": 14,
@@ -992,17 +992,17 @@
 },
 {
 "rank": 15,
-"title": "시지프 신화",
-"author": "알베르 카뮈",
-"publisher": "민음사",
-"note": "ㅣ 민음사 세계문학전집 343"
+"title": "포문",
+"author": "김혼비",
+"publisher": "난다",
+"note": "“가자, 포한테!”"
 },
 {
 "rank": 16,
-"title": "옥희와 상열",
-"author": "임옥희",
-"publisher": "어웨이크(AWAKE)",
-"note": "늙음과 공존에 관하여 ㅣ 아지트 1  Choice"
+"title": "돌이 되고 싶은 나그네",
+"author": "정샘목",
+"publisher": "종이섬",
+"note": ""
 },
 {
 "rank": 17,
@@ -1013,92 +1013,92 @@
 },
 {
 "rank": 18,
-"title": "마더북",
-"author": "엘마 판 플리트",
-"publisher": "반비",
-"note": "어머니의 삶을 기록하면 가장 소중한 책이 된다 ㅣ 마더북"
-},
-{
-"rank": 19,
-"title": "책 공포증",
-"author": "세라 치하야",
-"publisher": "미간",
-"note": "어느 독서광의 고백  Choice"
-},
-{
-"rank": 20,
 "title": "기분이 태도가 되지 말자 (30만 부 기념 최신 개정판)",
 "author": "김수현(훈글)",
 "publisher": "하이스트",
 "note": "기분을 관리할 줄 알아야 인생이 관리 된다"
 },
 {
-"rank": 21,
-"title": "망그러진 만화 4",
-"author": "유랑",
-"publisher": "좋은생각",
-"note": "ㅣ 망그러진 만화 4"
-},
-{
-"rank": 22,
-"title": "라이온즈 블루 그 자체",
-"author": "윤승재",
-"publisher": "브레인스토어",
-"note": "푸른 피의 에이스 원태인의 진심들"
-},
-{
-"rank": 23,
+"rank": 19,
 "title": "이 지랄맞음이 쌓여 축제가 되겠지",
 "author": "조승리",
 "publisher": "달",
 "note": ""
 },
 {
-"rank": 24,
-"title": "불안",
-"author": "알랭 드 보통",
-"publisher": "은행나무",
-"note": "개정판"
-},
-{
-"rank": 25,
+"rank": 20,
 "title": "너를 아끼며 살아라",
 "author": "나태주",
 "publisher": "더블북",
 "note": "나태주 시인이 들려주는 가장 소중한 말, 2026년 수원시 올해의 책"
 },
 {
-"rank": 26,
-"title": "포문",
-"author": "김혼비",
-"publisher": "난다",
-"note": "“가자, 포한테!”"
+"rank": 21,
+"title": "나는 왜 오늘도 피아노 앞에 앉을까",
+"author": "안종도",
+"publisher": "어크로스",
+"note": "피아니스트 안종도 에세이"
 },
 {
-"rank": 27,
-"title": "작은 은총들",
-"author": "김금희",
-"publisher": "페퍼로니",
+"rank": 22,
+"title": "고르고르 기분 가게",
+"author": "슬로보트",
+"publisher": "어떤우주",
+"note": "ㅣ 고르고르   Choice"
+},
+{
+"rank": 23,
+"title": "일본 광고 카피 도감 (윈터 에디션)",
+"author": "오하림",
+"publisher": "서교책방",
 "note": ""
 },
 {
-"rank": 28,
+"rank": 24,
+"title": "책 공포증",
+"author": "세라 치하야",
+"publisher": "미간",
+"note": "어느 독서광의 고백  Choice"
+},
+{
+"rank": 25,
 "title": "에로스, 달콤씁쓸한",
 "author": "앤 카슨",
 "publisher": "난다",
 "note": "ㅣ 모호"
 },
 {
-"rank": 29,
-"title": "애매함을 사랑하기",
-"author": "이창현(코유)",
-"publisher": "고유",
+"rank": 26,
+"title": "곽튜브 인생 표류기",
+"author": "곽준빈",
+"publisher": "아라크네",
+"note": "히키코모리의 유쾌한 반란"
+},
+{
+"rank": 27,
+"title": "혼잣말까지 다정한 사람",
+"author": "황예현",
+"publisher": "포레스트 웨일",
 "note": ""
 },
 {
+"rank": 28,
+"title": "마더북",
+"author": "엘마 판 플리트",
+"publisher": "반비",
+"note": "어머니의 삶을 기록하면 가장 소중한 책이 된다 ㅣ 마더북"
+},
+{
+"rank": 29,
+"title": "물고기는 존재하지 않는다",
+"author": "룰루 밀러",
+"publisher": "곰출판",
+"note": "상실, 사랑 그리고 숨어 있는 삶의 질서에 관한 이야기  Choice"
+},
+{
 "rank": 30,
-"title": "행복할 거야 이래도 되나 싶을 정도로",
-"author": "일홍",
+"title": "구원에게",
+"author": "정영욱",
 "publisher": "부크럼",
 "note": ""
 }
@@ -1109,7 +1109,7 @@
 "store": "소설",
 "order": 6,
 "period": "이번 주",
-"asOf": "2026-12-21",
+"asOf": "2026-12-28",
 "source": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=1",
 "sourceName": "알라딘 주간 베스트셀러",
 "items": [
@@ -1122,17 +1122,17 @@
 },
 {
 "rank": 2,
-"title": "가호",
-"author": "무라카미 하루키",
-"publisher": "문학동네",
+"title": "핑거스미스 (알라딘 리커버 특별판)",
+"author": "세라 워터스",
+"publisher": "열린책들",
 "note": ""
 },
 {
 "rank": 3,
-"title": "모순",
-"author": "양귀자",
-"publisher": "쓰다",
-"note": "개정판  Choice"
+"title": "가호",
+"author": "무라카미 하루키",
+"publisher": "문학동네",
+"note": ""
 },
 {
 "rank": 4,
@@ -1150,24 +1150,24 @@
 },
 {
 "rank": 6,
+"title": "모순",
+"author": "양귀자",
+"publisher": "쓰다",
+"note": "개정판  Choice"
+},
+{
+"rank": 7,
 "title": "수족관",
 "author": "유래혁",
 "publisher": "포스터샵",
 "note": ""
 },
 {
-"rank": 7,
+"rank": 8,
 "title": "데미안",
 "author": "헤르만 헤세",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 44  Choice"
-},
-{
-"rank": 8,
-"title": "일일 반출록",
-"author": "성해나",
-"publisher": "무제",
-"note": "ㅣ 듣는 소설 2  Choice"
 },
 {
 "rank": 9,
@@ -1185,143 +1185,143 @@
 },
 {
 "rank": 11,
-"title": "상실의 숲",
-"author": "샬롯 맥커너히",
-"publisher": "다산책방",
-"note": ""
-},
-{
-"rank": 12,
-"title": "[세트] 디어 제인 오스틴 에디션 2기 세트 - 전3권",
-"author": "제인 오스틴",
-"publisher": "엘리",
-"note": "ㅣ 디어 제인 오스틴 에디션"
-},
-{
-"rank": 13,
 "title": "이방인",
 "author": "알베르 카뮈",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 266"
 },
 {
+"rank": 12,
+"title": "일일 반출록",
+"author": "성해나",
+"publisher": "무제",
+"note": "ㅣ 듣는 소설 2  Choice"
+},
+{
+"rank": 13,
+"title": "상실의 숲",
+"author": "샬롯 맥커너히",
+"publisher": "다산책방",
+"note": ""
+},
+{
 "rank": 14,
-"title": "빨강의 자서전",
-"author": "앤 카슨",
-"publisher": "한겨레출판",
-"note": "시로 쓴 소설"
-},
-{
-"rank": 15,
-"title": "나뭇잎 프레디 이야기",
-"author": "레오 버스카글리아",
-"publisher": "윌북",
-"note": ""
-},
-{
-"rank": 16,
-"title": "프로젝트 헤일메리",
-"author": "앤디 위어",
-"publisher": "알에이치코리아(RHK)",
-"note": "ㅣ 앤디 위어 우주 3부작"
-},
-{
-"rank": 17,
-"title": "악의 파라다이스 1",
-"author": "기욤 뮈소",
-"publisher": "밝은세상",
-"note": ""
-},
-{
-"rank": 18,
 "title": "인간 실격",
 "author": "다자이 오사무",
 "publisher": "민음사",
 "note": "ㅣ 민음사 세계문학전집 103"
 },
 {
-"rank": 19,
-"title": "아메리칸 학원 1",
-"author": "이민진",
-"publisher": "현대문학",
-"note": ""
+"rank": 15,
+"title": "프로젝트 헤일메리",
+"author": "앤디 위어",
+"publisher": "알에이치코리아(RHK)",
+"note": "ㅣ 앤디 위어 우주 3부작"
 },
 {
-"rank": 20,
-"title": "악의 파라다이스 2",
-"author": "기욤 뮈소",
-"publisher": "밝은세상",
-"note": ""
-},
-{
-"rank": 21,
-"title": "쥬디 할머니",
-"author": "박완서",
-"publisher": "문학동네",
-"note": "소설가가 사랑하는 박완서 단편 베스트 10  Choice"
-},
-{
-"rank": 22,
-"title": "메레 들판을 본다",
-"author": "배수아",
-"publisher": "문학동네",
-"note": "Choice"
-},
-{
-"rank": 23,
-"title": "겨울 속으로",
-"author": "군나르 군나르손",
-"publisher": "윌북",
-"note": ""
-},
-{
-"rank": 24,
-"title": "오만과 편견",
-"author": "제인 오스틴",
+"rank": 16,
+"title": "면도날",
+"author": "서머싯 몸",
 "publisher": "민음사",
-"note": "ㅣ 민음사 세계문학전집 88"
+"note": "ㅣ 민음사 세계문학전집 214"
 },
 {
-"rank": 25,
-"title": "상자 속의 사나이 (먼슬리 클래식)",
-"author": "안톤 파블로비치 체호프",
-"publisher": "문학동네",
-"note": "ㅣ 먼슬리 클래식 24"
+"rank": 17,
+"title": "압록강은 흐른다",
+"author": "이미륵",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 500"
 },
 {
-"rank": 26,
-"title": "레이디 수전",
-"author": "제인 오스틴",
-"publisher": "위즈덤하우스",
-"note": "ㅣ 위픽 클래식"
-},
-{
-"rank": 27,
-"title": "크리스마스 캐럴",
-"author": "찰스 디킨스",
-"publisher": "위즈덤하우스",
-"note": "ㅣ 위픽 클래식"
-},
-{
-"rank": 28,
+"rank": 18,
 "title": "괴테는 모든 것을 말했다",
 "author": "스즈키 유이",
 "publisher": "리프",
 "note": "제172회 아쿠타가와상 수상작"
 },
 {
-"rank": 29,
-"title": "안녕이라 그랬어",
-"author": "김애란",
+"rank": 19,
+"title": "근대 노가쿠집",
+"author": "미시마 유키오",
+"publisher": "시와서",
+"note": "미시마 유키오 희곡선"
+},
+{
+"rank": 20,
+"title": "테오",
+"author": "앨런 레비",
+"publisher": "오팬하우스",
+"note": ""
+},
+{
+"rank": 21,
+"title": "차라투스트라는 이렇게 말했다",
+"author": "프리드리히 니체",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 94"
+},
+{
+"rank": 22,
+"title": "자기 앞의 생",
+"author": "에밀 아자르",
 "publisher": "문학동네",
-"note": "Choice"
+"note": ""
+},
+{
+"rank": 23,
+"title": "오만과 편견",
+"author": "제인 오스틴",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 88"
+},
+{
+"rank": 24,
+"title": "빨강의 자서전",
+"author": "앤 카슨",
+"publisher": "한겨레출판",
+"note": "시로 쓴 소설"
+},
+{
+"rank": 25,
+"title": "설국",
+"author": "가와바타 야스나리",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 61"
+},
+{
+"rank": 26,
+"title": "노르웨이의 숲",
+"author": "무라카미 하루키",
+"publisher": "민음사",
+"note": ""
+},
+{
+"rank": 27,
+"title": "급류",
+"author": "정대건",
+"publisher": "민음사",
+"note": "ㅣ 오늘의 젊은 작가 40  Choice"
+},
+{
+"rank": 28,
+"title": "체호프 단편선",
+"author": "안톤 파블로비치 체호프",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 70"
+},
+{
+"rank": 29,
+"title": "쥬디 할머니",
+"author": "박완서",
+"publisher": "문학동네",
+"note": "소설가가 사랑하는 박완서 단편 베스트 10  Choice"
 },
 {
 "rank": 30,
-"title": "아메리칸 학원 2",
-"author": "이민진",
-"publisher": "현대문학",
-"note": ""
+"title": "1984",
+"author": "조지 오웰",
+"publisher": "민음사",
+"note": "ㅣ 민음사 세계문학전집 77"
 }
 ]
 },
@@ -1330,7 +1330,7 @@
 "store": "과학",
 "order": 7,
 "period": "이번 주",
-"asOf": "2026-12-21",
+"asOf": "2026-12-28",
 "source": "https://www.aladin.co.kr/shop/common/wbest.aspx?BestType=Bestseller&BranchType=1&CID=987",
 "sourceName": "알라딘 주간 베스트셀러",
 "items": [
@@ -1350,10 +1350,10 @@
 },
 {
 "rank": 3,
-"title": "지능의 기원",
-"author": "맥스 베넷",
-"publisher": "더퀘스트",
-"note": "우리의 뇌 그리고 AI를 만든 다섯 번의 혁신"
+"title": "창백한 푸른 점",
+"author": "칼 세이건",
+"publisher": "사이언스북스",
+"note": "우주에서 인간의 미래에 대한 전망 ㅣ 칼 세이건 선집 2"
 },
 {
 "rank": 4,
@@ -1364,122 +1364,122 @@
 },
 {
 "rank": 5,
-"title": "이기적 유전자 (50주년 기념판)",
-"author": "리처드 도킨스",
-"publisher": "을유문화사",
-"note": ""
-},
-{
-"rank": 6,
-"title": "90가지 재앙으로 읽는 세계사",
-"author": "스티븐 위어",
-"publisher": "현대지성",
-"note": "트로이전쟁부터 월스트리트까지 역사를 뒤흔든 최악의 선택들 ㅣ 테마로 읽는 역사"
-},
-{
-"rank": 7,
-"title": "원소 원정대",
-"author": "아게도리도리",
-"publisher": "윌북주니어",
-"note": "118개 캐릭터로 마스터하는 주기율표 공략집"
-},
-{
-"rank": 8,
-"title": "창백한 푸른 점",
-"author": "칼 세이건",
-"publisher": "사이언스북스",
-"note": "우주에서 인간의 미래에 대한 전망 ㅣ 칼 세이건 선집 2"
-},
-{
-"rank": 9,
 "title": "코스모스",
 "author": "칼 세이건",
 "publisher": "사이언스북스",
 "note": "개인적 여정 ㅣ 칼 세이건 선집 1"
 },
 {
-"rank": 10,
-"title": "김범준의 과학 독서 클럽",
-"author": "김범준",
-"publisher": "동아시아",
-"note": "아인슈타인과 뉴턴부터 고전이 될 SF 걸작까지, 과학책 읽기의 매혹적 순간들"
+"rank": 6,
+"title": "지능의 기원",
+"author": "맥스 베넷",
+"publisher": "더퀘스트",
+"note": "우리의 뇌 그리고 AI를 만든 다섯 번의 혁신"
 },
 {
-"rank": 11,
-"title": "세상이 그대를 속일지라도",
-"author": "김상욱",
-"publisher": "동아시아",
-"note": "변화의 시대, 변하지 않는 것에 대하여"
-},
-{
-"rank": 12,
-"title": "생각의 법칙",
-"author": "톰 그리피스",
-"publisher": "21세기북스",
-"note": "인간의 생각에서 AI의 알고리즘까지, 300년의 지능 혁명 ㅣ 프린키피아 14"
-},
-{
-"rank": 13,
+"rank": 7,
 "title": "이상한 AI, 속이는 AI, 위험한 AI",
 "author": "한상기",
 "publisher": "책만",
 "note": "안전한 AGI를 위해 알아야 할 AI의 10가지 그림자"
 },
 {
-"rank": 14,
+"rank": 8,
 "title": "콘택트",
 "author": "칼 세이건",
 "publisher": "사이언스북스",
 "note": "ㅣ 칼 세이건 선집 3"
 },
 {
-"rank": 15,
-"title": "물고기는 존재하지 않는다",
-"author": "룰루 밀러",
-"publisher": "곰출판",
-"note": "상실, 사랑 그리고 숨어 있는 삶의 질서에 관한 이야기  Choice"
-},
-{
-"rank": 16,
-"title": "이끼에게 이름을 묻다",
-"author": "윤영준",
-"publisher": "눌와",
-"note": "보도블록 틈새부터 남극의 설원까지, 이끼 분류학자의 여정"
-},
-{
-"rank": 17,
-"title": "잊혀진 조상의 그림자",
-"author": "칼 세이건",
-"publisher": "사이언스북스",
-"note": "인류의 본질과 기원에 대하여 ㅣ 칼 세이건 선집 4"
-},
-{
-"rank": 18,
+"rank": 9,
 "title": "악령이 출몰하는 세상",
 "author": "칼 세이건",
 "publisher": "사이언스북스",
 "note": "과학, 어둠 속의 촛불 ㅣ 칼 세이건 선집 5"
 },
 {
-"rank": 19,
-"title": "인간과 AI 사이, 의식이란 도대체 무엇일까?",
-"author": "스켑틱 협회 편집부",
-"publisher": "바다출판사",
-"note": "ㅣ 스켑틱 SKEPTIC 48  정가제 FREE"
+"rank": 10,
+"title": "이기적 유전자 (50주년 기념판)",
+"author": "리처드 도킨스",
+"publisher": "을유문화사",
+"note": ""
 },
 {
-"rank": 20,
+"rank": 11,
+"title": "원소 원정대",
+"author": "아게도리도리",
+"publisher": "윌북주니어",
+"note": "118개 캐릭터로 마스터하는 주기율표 공략집"
+},
+{
+"rank": 12,
 "title": "나는 어떻게 뇌를 늙게 하는가",
 "author": "토미 우드",
 "publisher": "메이븐",
 "note": "아주 작은 행동이 불러오는 뇌의 극적인 변화"
 },
 {
-"rank": 21,
+"rank": 13,
+"title": "잊혀진 조상의 그림자",
+"author": "칼 세이건",
+"publisher": "사이언스북스",
+"note": "인류의 본질과 기원에 대하여 ㅣ 칼 세이건 선집 4"
+},
+{
+"rank": 14,
+"title": "AI, 신의 탄생 인간의 종말",
+"author": "엘리에저 유드코스키",
+"publisher": "상상스퀘어",
+"note": "초지능의 탄생, 그 이후 벌어질 일들"
+},
+{
+"rank": 15,
+"title": "세상이 그대를 속일지라도",
+"author": "김상욱",
+"publisher": "동아시아",
+"note": "변화의 시대, 변하지 않는 것에 대하여"
+},
+{
+"rank": 16,
+"title": "90가지 재앙으로 읽는 세계사",
+"author": "스티븐 위어",
+"publisher": "현대지성",
+"note": "트로이전쟁부터 월스트리트까지 역사를 뒤흔든 최악의 선택들 ㅣ 테마로 읽는 역사"
+},
+{
+"rank": 17,
+"title": "물고기는 존재하지 않는다",
+"author": "룰루 밀러",
+"publisher": "곰출판",
+"note": "상실, 사랑 그리고 숨어 있는 삶의 질서에 관한 이야기  Choice"
+},
+{
+"rank": 18,
 "title": "지구와 우주 사이 거의 모든 것의 과학",
 "author": "지구",
 "publisher": "빅피시",
 "note": "생명과 멸종, 기후와 환경, 에너지와 미래 기술까지"
+},
+{
+"rank": 19,
+"title": "수학은 어떻게 아름다움을 만들어내는가",
+"author": "마커스 드 사토이",
+"publisher": "북라이프",
+"note": "황금비, 피보나치수열, 프랙털 등 예술과 자연에서 발견한 9가지 수학적 청사진"
+},
+{
+"rank": 20,
+"title": "김범준의 과학 독서 클럽",
+"author": "김범준",
+"publisher": "동아시아",
+"note": "아인슈타인과 뉴턴부터 고전이 될 SF 걸작까지, 과학책 읽기의 매혹적 순간들"
+},
+{
+"rank": 21,
+"title": "삶의 난제를 푸는 수학",
+"author": "테드 딘터스미스",
+"publisher": "서스테인",
+"note": "미지수로 가득한 세상에서 최적의 답을 찾는 법"
 },
 {
 "rank": 22,
@@ -1490,59 +1490,59 @@
 },
 {
 "rank": 23,
-"title": "AI, 신의 탄생 인간의 종말",
-"author": "엘리에저 유드코스키",
-"publisher": "상상스퀘어",
-"note": "초지능의 탄생, 그 이후 벌어질 일들"
+"title": "세상은 어떻게 멸망하는가",
+"author": "원종우",
+"publisher": "디플롯",
+"note": "AI의 폭주부터 우주의 삭제까지 레벨 6 아포칼립스 스포일러"
 },
 {
 "rank": 24,
-"title": "이상한 과학책 : 세상의 원리 편",
-"author": "김진우(은잡지)",
-"publisher": "빅피시",
-"note": "몸속부터 우주까지 탐험하는 엉뚱한 과학 여행 ㅣ 이상한 과학책"
+"title": "특이점이 온다",
+"author": "레이 커즈와일",
+"publisher": "김영사",
+"note": "기술이 인간을 초월하는 순간"
 },
 {
 "rank": 25,
+"title": "생각의 법칙",
+"author": "톰 그리피스",
+"publisher": "21세기북스",
+"note": "인간의 생각에서 AI의 알고리즘까지, 300년의 지능 혁명 ㅣ 프린키피아 14"
+},
+{
+"rank": 26,
 "title": "우리는 서로를 통해 존재한다",
 "author": "카를로 로벨리",
 "publisher": "쌤앤파커스",
 "note": "만물의 평등에 관하여  Choice"
 },
 {
-"rank": 26,
-"title": "인간, 걷는 식물",
-"author": "후지하라 다쓰시",
-"publisher": "연립서가",
-"note": "ㅣ 연립서가 인문교양 시리즈 표표 1"
-},
-{
 "rank": 27,
-"title": "빅뱅 전쟁",
-"author": "니아예시 아프쇼르디",
-"publisher": "김영사",
-"note": "우주의 기원에 관한 새로운 이야기들"
-},
-{
-"rank": 28,
 "title": "완벽한 원시인 (10만 부 리커버 에디션)",
 "author": "자청",
 "publisher": "필로틱",
 "note": "10만 년을 되돌려 되찾는 뇌 설계도"
 },
 {
+"rank": 28,
+"title": "인간과 AI 사이, 의식이란 도대체 무엇일까?",
+"author": "스켑틱 협회 편집부",
+"publisher": "바다출판사",
+"note": "ㅣ 스켑틱 SKEPTIC 48  정가제 FREE"
+},
+{
 "rank": 29,
-"title": "시간은 흐르지 않는다 (알라딘 리커버 특별판)",
-"author": "카를로 로벨리",
-"publisher": "쌤앤파커스",
-"note": ""
+"title": "이끼에게 이름을 묻다",
+"author": "윤영준",
+"publisher": "눌와",
+"note": "보도블록 틈새부터 남극의 설원까지, 이끼 분류학자의 여정"
 },
 {
 "rank": 30,
-"title": "거의 모든 것의 역사 2.0",
-"author": "빌 브라이슨",
-"publisher": "까치",
-"note": "Choice"
+"title": "인피니티 머신",
+"author": "세바스찬 말라비",
+"publisher": "위즈덤하우스",
+"note": "데미스 허사비스와 딥마인드, AI의 탄생과 초지능을 향한 도전까지"
 }
 ]
 }
